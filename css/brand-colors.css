@@ -1,0 +1,255 @@
+/* ROBBINS BUILDERS LLC — WARM WOOD & BARN RED
+   Load AFTER css/styles.css and page-specific style blocks.
+   Color and logo adjustments only; original typography, layout and
+   responsive rules remain in your existing stylesheet. */
+
+:root {
+    --rb-cream: #F3EDE2;
+    --rb-paper: #F8F3EA;
+    --rb-sand: #E9DDCA;
+    --rb-tan: #DFD0B9;
+    --rb-walnut: #352A21;
+    --rb-wood: #60452E;
+    --rb-ink: #302820;
+    --rb-muted: #574B40;
+    --rb-red: #84221C;
+    --rb-red-dark: #681713;
+    --rb-gold: #B58035;
+    --rb-gold-dark: #76501D;
+    --rb-gold-light: #E5C58E;
+    --rb-line: #D1BEA4;
+}
+
+/* General surfaces */
+body {
+    background-color: var(--rb-cream);
+    color: var(--rb-ink);
+}
+
+/* Warm header: preserve existing header and navigation geometry. */
+body header, body .site-header {
+    background: var(--rb-sand);
+    color: var(--rb-ink);
+    border-color: var(--rb-gold);
+}
+body header .logo-link { background: transparent; }
+body header .logo {
+    /* The original mark was landscape; constrain the new square mark
+       so it does not make the header unnecessarily tall. */
+    width: min(90%, 250px);
+    max-width: 250px;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    filter: none;
+    mix-blend-mode: multiply;
+    background: transparent;
+}
+body header nav a, body header .main-nav a {
+    background: transparent;
+    color: var(--rb-walnut);
+    border-color: var(--rb-gold-dark);
+}
+body header nav a:hover, body header .main-nav a:hover,
+body header nav a:focus-visible, body header .main-nav a:focus-visible,
+body header .main-nav a.active {
+    background: var(--rb-wood);
+    border-color: var(--rb-wood);
+    color: var(--rb-paper);
+}
+body header nav a[href="contact.html"],
+body header .main-nav a.nav-cta {
+    background: var(--rb-red);
+    color: var(--rb-paper);
+    border-color: var(--rb-red);
+}
+body header nav a[href="contact.html"]:hover,
+body header .main-nav a.nav-cta:hover,
+body header .main-nav a.nav-cta:focus-visible {
+    background: var(--rb-red-dark);
+    border-color: var(--rb-red-dark);
+    color: var(--rb-paper);
+}
+
+/* Preserve existing hero background images. Warm the overlays instead. */
+body .home-hero, body .gallery-hero, body .page-hero,
+body .testimonials-hero {
+    background-color: var(--rb-walnut);
+    color: var(--rb-paper);
+}
+body .hero-overlay, body .gallery-hero-overlay, body .page-hero-overlay {
+    background: linear-gradient(115deg, rgba(41,30,23,.87), rgba(53,42,33,.62));
+}
+body .home-hero-content h1, body .gallery-hero-content h1,
+body .page-hero-content h1,
+body .home-hero-content p, body .gallery-hero-content p,
+body .page-hero-content p {
+    color: var(--rb-paper);
+}
+body .home-hero-content .hero-eyebrow,
+body .gallery-hero-content .hero-eyebrow,
+body .page-hero-content .hero-eyebrow { color: var(--rb-gold-light); }
+
+/* Section backgrounds alternate warm parchment and sand. */
+body .hero, body .services-section,
+body .gallery-preview-section, body .gallery-section,
+body .gallery-intro, body .project-gallery-section,
+body .about-page, body .contact-page {
+    background: var(--rb-cream);
+}
+body .trust-bar, body .about-preview, body .about-section,
+body .testimonial-preview-section, body .testimonials-section,
+body .testimonials-page-section, body .review-cta {
+    background: var(--rb-sand);
+    color: var(--rb-ink);
+}
+body .license-section, body .service-area {
+    background: var(--rb-paper);
+    color: var(--rb-muted);
+}
+body .section-heading h2, body .services-section h2,
+body .about-content h1, body .about-section h2,
+body .contact-page h1, body .gallery-section h2,
+body .testimonials-section h2, body .preview-content h2,
+body .review-cta h2, body .license-section h3 {
+    color: var(--rb-wood);
+}
+body .section-kicker { color: var(--rb-gold-dark); }
+body .hero p, body .about-content p, body .contact-page p,
+body .section-heading p:not(.section-kicker),
+body .preview-content p:not(.section-kicker),
+body .service-card p, body .testimonial-quote,
+body .project-card figcaption p, body .service-area p,
+body .license-section p {
+    color: var(--rb-muted);
+}
+
+/* Trust badges: red and antique gold, without changing icon shapes. */
+body .trust-icon {
+    background: linear-gradient(145deg, var(--rb-red), var(--rb-red-dark));
+    border-color: var(--rb-gold);
+    color: var(--rb-paper);
+}
+body .trust-text strong { color: var(--rb-walnut); }
+body .trust-text span { color: var(--rb-muted); }
+
+/* Cards and form containers — no stark white. */
+body .service-card, body .project-card, body .testimonial-card,
+body .testimonial, body .testimonial-card-large,
+body .form-wrapper {
+    background: var(--rb-paper);
+    border-color: var(--rb-line);
+}
+body .service-card-content, body .project-card figcaption {
+    background-color: var(--rb-paper);
+}
+body .service-card h3, body .project-card h3,
+body .testimonial-author, body .testimonial-details {
+    color: var(--rb-wood);
+}
+body .testimonial-stars { color: var(--rb-gold-dark); }
+body .service-link { color: var(--rb-red); }
+body .service-link:hover { color: var(--rb-red-dark); }
+body input, body textarea, body select {
+    background-color: var(--rb-paper);
+    color: var(--rb-ink);
+    border-color: var(--rb-line);
+}
+/* The hosted Google Form controls its own interior colors. */
+
+/* Buttons and gallery controls. Existing button sizes are untouched. */
+body .btn, body .btn-primary, body .carousel-btn,
+body .lightbox-close, body .lightbox-navigation {
+    background: var(--rb-red);
+    border-color: var(--rb-red);
+    color: var(--rb-paper);
+}
+body .btn:hover, body .btn-primary:hover, body .carousel-btn:hover,
+body .lightbox-close:hover, body .lightbox-navigation:hover {
+    background: var(--rb-red-dark);
+    border-color: var(--rb-red-dark);
+    color: var(--rb-paper);
+}
+body .btn-secondary, body .btn-outline-light {
+    background: transparent;
+    color: var(--rb-paper);
+    border-color: var(--rb-gold-light);
+}
+body .btn-secondary:hover, body .btn-outline-light:hover {
+    background: var(--rb-paper);
+    color: var(--rb-walnut);
+    border-color: var(--rb-paper);
+}
+body .btn-light {
+    background: var(--rb-paper);
+    border-color: var(--rb-paper);
+    color: var(--rb-red-dark);
+}
+body .btn-light:hover {
+    background: var(--rb-tan);
+    color: var(--rb-walnut);
+    border-color: var(--rb-tan);
+}
+body .project-overlay, body .gallery-preview-item span {
+    background-color: rgba(53,42,33,.82);
+    color: var(--rb-paper);
+}
+body .gallery-lightbox .lightbox-backdrop {
+    background-color: rgba(35,26,20,.95);
+}
+body #lightboxTitle { color: var(--rb-paper); }
+
+/* Deep red call-to-action bands. */
+body .estimate-cta, body .gallery-cta {
+    background: var(--rb-red-dark);
+    color: var(--rb-paper);
+}
+body .estimate-cta h2, body .gallery-cta h2,
+body .estimate-cta p, body .gallery-cta p {
+    color: var(--rb-paper);
+}
+body .estimate-cta .section-kicker,
+body .gallery-cta .section-kicker { color: var(--rb-gold-light); }
+
+/* Warm dark footer, with a parchment-backed version of the same logo. */
+body footer, body .site-footer {
+    background: var(--rb-walnut);
+    color: var(--rb-paper);
+    border-color: var(--rb-gold);
+}
+body footer p, body .site-footer p { color: var(--rb-paper); }
+body footer h3, body .site-footer h3 { color: var(--rb-gold-light); }
+body footer a, body .site-footer a {
+    color: var(--rb-paper);
+    border-color: var(--rb-gold-light);
+}
+body footer a:hover, body .site-footer a:hover { color: var(--rb-gold-light); }
+body .footer-bottom { border-color: var(--rb-gold); }
+body .footer-logo-link {
+    background: var(--rb-sand);
+    isolation: isolate;
+    border-radius: 5px;
+    display: inline-block;
+}
+body .footer-logo {
+    width: min(100%, 170px);
+    max-width: 170px;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    filter: none;
+    mix-blend-mode: multiply;
+}
+
+/* Focus colors and scaled logo for existing responsive layouts. */
+body :focus-visible { outline-color: var(--rb-gold-dark); }
+body footer :focus-visible, body .home-hero :focus-visible,
+body .estimate-cta :focus-visible, body .gallery-cta :focus-visible,
+body .gallery-lightbox :focus-visible { outline-color: var(--rb-gold-light); }
+@media (max-width: 1024px) {
+    body header .logo { width: min(90%, 210px); }
+}
+@media (max-width: 600px) {
+    body header .logo { width: min(85%, 175px); }
+    body .footer-logo { width: min(100%, 140px); }
+}
