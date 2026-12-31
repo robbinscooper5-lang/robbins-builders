@@ -373,3 +373,251 @@
     body .trust-bar { grid-template-columns: minmax(0, 1fr); }
     body .contact-page { padding-inline: 12px; }
 }
+
+/* Robbins Builders — compact mobile footer
+   Applies to every page through the shared responsive stylesheet.
+   Keep the desktop and tablet layout and branding as they are. */
+@media (max-width: 700px) {
+    body footer.site-footer {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 18px 88px;
+        padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+        text-align: center;
+    }
+    body footer.site-footer .footer-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: stretch;
+        align-items: start;
+        width: 100%;
+        max-width: 480px;
+        gap: 23px;
+        padding: 0;
+        margin: 0 auto;
+        text-align: center;
+    }
+    body footer.site-footer .footer-brand,
+    body footer.site-footer .footer-column {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+    /* Square logo backing; remove the old logo's landscape dimensions
+       and extra padding so the new logo is genuinely centered. */
+    body footer.site-footer .footer-logo-link {
+        box-sizing: border-box;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 132px;
+        height: 132px;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0 auto;
+        padding: 0;
+        border-radius: 7px;
+        overflow: hidden;
+        vertical-align: middle;
+        line-height: 0;
+    }
+    body footer.site-footer .footer-logo {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: 132px;
+        max-height: 132px;
+        object-fit: contain;
+        object-position: center;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+    }
+    body footer.site-footer .footer-description {
+        max-width: 340px;
+        margin: 10px auto 0;
+        padding: 0;
+        text-align: center;
+        font-size: .9rem;
+        line-height: 1.5;
+    }
+    body footer.site-footer .footer-column h3 {
+        padding: 0;
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+        line-height: 1.3;
+        text-align: center;
+        letter-spacing: normal;
+    }
+    /* Two-column navigation saves vertical space; the final estimate
+       link is centered on its own row. */
+    body footer.site-footer .footer-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        justify-items: stretch;
+        gap: 0 8px;
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
+        padding: 0;
+    }
+    body footer.site-footer .footer-links a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        min-height: 44px;
+        margin: 0;
+        padding: 7px 4px;
+        border: 0;
+        background: transparent;
+        text-align: center;
+        font-size: .95rem;
+        line-height: 1.3;
+        white-space: normal;
+    }
+    body footer.site-footer .footer-links a:last-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: auto;
+    }
+    /* Center all contact and licensing information, including icons. */
+    body footer.site-footer .footer-contact,
+    body footer.site-footer .footer-license {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+        padding: 0;
+        gap: 6px;
+        text-align: center;
+        font-size: .95rem;
+        line-height: 1.5;
+    }
+    body footer.site-footer .footer-contact a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 44px;
+        width: auto;
+        max-width: 100%;
+        margin: 0;
+        padding: 4px 8px;
+        text-align: center;
+        border: 0;
+        white-space: normal;
+        font-size: .95rem;
+    }
+    body footer.site-footer .footer-contact p,
+    body footer.site-footer .footer-license p {
+        display: block;
+        width: 100%;
+        max-width: 340px;
+        margin: 0;
+        padding: 0;
+        font-size: .95rem;
+        line-height: 1.5;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+    body footer.site-footer .footer-contact p span[aria-hidden="true"] {
+        display: inline;
+        margin: 0 5px 0 0;
+        vertical-align: baseline;
+    }
+    /* Finish with a centered copyright line and estimate link. */
+    body footer.site-footer .footer-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        width: 100%;
+        max-width: 480px;
+        margin: 24px auto 0;
+        padding: 16px 0 0;
+        text-align: center;
+        border-top: 1px solid var(--rb-gold, #B58035);
+        box-sizing: border-box;
+    }
+    body footer.site-footer .footer-bottom p {
+        margin: 0;
+        padding: 0;
+        font-size: .85rem;
+        line-height: 1.5;
+        text-align: center;
+    }
+    body footer.site-footer .footer-bottom a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        max-width: 100%;
+        margin: 0;
+        padding: 7px 12px;
+        font-size: .95rem;
+        line-height: 1.4;
+        text-align: center;
+        white-space: normal;
+    }
+}
+
+
+/* Mobile footer — visually separate the three content sections. */
+@media (max-width: 700px) {
+    body footer.site-footer .footer-container {
+        gap: 16px;
+    }
+
+    body footer.site-footer .footer-brand {
+        margin-bottom: 6px;
+    }
+
+    body footer.site-footer .footer-column {
+        box-sizing: border-box;
+        padding: 17px 14px 15px;
+        background: #403429;
+        border: 1px solid rgba(229, 197, 142, .28);
+        border-top: 2px solid var(--rb-gold, #B58035);
+        border-radius: 8px;
+    }
+
+    body footer.site-footer .footer-column h3 {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 12px;
+        padding: 0 0 10px;
+        border-bottom: 1px solid rgba(229, 197, 142, .28);
+        color: var(--rb-gold-light, #E5C58E);
+        font-size: 1.1rem;
+        line-height: 1.3;
+        text-align: center;
+        letter-spacing: .035em;
+    }
+
+    body footer.site-footer .footer-links {
+        gap: 0 8px;
+    }
+
+    body footer.site-footer .footer-contact,
+    body footer.site-footer .footer-license {
+        gap: 7px;
+    }
+
+    body footer.site-footer .footer-bottom {
+        margin-top: 24px;
+        padding-top: 18px;
+    }
+}
